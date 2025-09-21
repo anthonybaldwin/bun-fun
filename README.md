@@ -44,8 +44,8 @@ Development:
 ### Windows
 
 - Config: `%APPDATA%\Claude\claude_desktop_config.json`
-- Executable: `C:\path\to\bun-fun\mcp-server.exe`
-- Development: `C:\path\to\bun-fun\index.ts`
+- Executable: `C:\\path\\to\\bun-fun\\mcp-server.exe`
+- Development: `C:\\path\\to\\bun-fun\\index.ts`
 
 ### macOS
 
@@ -68,8 +68,8 @@ claude mcp add example-mcp-server-dev "bun" --args "run" "<path-to-index.ts>"
 ```
 
 #### Windows
-- Executable: `C:\path\to\bun-fun\mcp-server.exe`
-- Development: `C:\path\to\bun-fun\index.ts`
+- Executable: `C:\\path\\to\\bun-fun\\mcp-server.exe`
+- Development: `C:\\path\\to\\bun-fun\\index.ts`
 
 #### macOS/Linux
 - Executable: `/path/to/bun-fun/mcp-server`

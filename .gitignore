@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Built executables
+mcp-server
+mcp-server.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.zed/
+.cursor/
+.vscode/
