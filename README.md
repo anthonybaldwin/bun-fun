@@ -86,3 +86,35 @@ claude mcp add-from-claude-desktop
 ## To-do
 
 - [ ] IDE examples
+
+## Available MCP Tools
+
+This server provides the following MCP tools:
+
+### `get_current_time`
+Returns the current time in ISO format.
+
+**Parameters:** None
+
+**Example response:** `2025-09-20T15:30:45.123Z`
+
+### `echo`
+Echoes back the provided message.
+
+**Parameters:**
+- `message` (string, required): The message to echo back
+
+**Example:**
+- Input: `{ "message": "Hello, world!" }`
+- Output: `Echo: Hello, world!`
+
+### `add_numbers`
+Adds two numbers together.
+
+**Parameters:**
+- `a` (number, required): First number
+- `b` (number, required): Second number
+
+**Example:**
+- Input: `{ "a": 5, "b": 3 }`
+- Output: `5 + 3 = 8`
