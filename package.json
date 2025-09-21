@@ -1,0 +1,17 @@
+{
+  "name": "mcp-server-example",
+  "version": "1.0.0",
+  "description": "Simple MCP server example compiled with Bun",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run index.ts",
+    "build": "bun build index.ts --compile --outfile mcp-server"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
